@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pedro</title>
+</head>
+
+<body>
+    <header>
+        <h1>pedro</h1>
+
+        <nav> <!-- Seção de navegação do site-->
+
+            <ul>
+                <li><a href="#sobre-mim">sobre mim</a></li>
+                <li><a href="#projetos">projetos</a></li>
+                <li><a href="#contato">contato</a></li>
+                <li><a href="https://www.google.com/" target="_blank">google</a></li>
+            </ul> <!-- Lista não ordenada para links do nosso menu -->
+
+        </nav>
+
+        <h2>titulo menor</h2>
+
+    </header>
+
+    <img src="https://www.w3schools.com/w3images/avatar2.png" alt="Foto de perfil">
+    <!-- Imagem de perfil do desenvolvedor -->
+
+    <section id="contato"> <!-- Seção de contato do site -->
+
+        <h3>contato</h3>
+
+        <address> <!-- Seção de contato do site -->
+
+            <p><a href="mailto:pedro@example.com">pedro@example.com</a></p>
+
+            <p>Telefone: <a href="tel:(11) 1234-5678">(11) 1234-5678</a></p>
+
+        </address>
+
+        <article> <!-- Seção principal do conteúdo do site -->
+
+            <p>
+
+                Olá, meu nome é Pedro e sou um desenvolvedor web apaixonado por criar experiências digitais incríveis.
+                Com
+                uma sólida formação em HTML, CSS e JavaScript, estou sempre buscando aprender novas tecnologias e
+                aprimorar
+                minhas habilidades para entregar projetos de alta qualidade. Meu objetivo é transformar ideias em
+                realidade,
+                criando sites e aplicações que sejam não apenas funcionais, mas também visualmente atraentes e fáceis de
+                usar.
+            </p>
+            ]
+        </article>
+
+        <section id="sobre-mim"> <!-- Seção sobre mim do site -->
+
+            <h3>Sobre mim</h3>
+
+            <p>
+                Sou um desenvolvedor web com experiência em front-end e back-end, especializado em criar soluções
+                personalizadas para atender às necessidades dos clientes. Tenho um forte compromisso com a qualidade do
+                código e a satisfação do cliente, sempre buscando entregar projetos que superem as expectativas.
+            </p>
+
+            <section id="projetos"> <!-- Seção de projetos do site -->
+
+
+                <h3>Projetos</h3>
+
+                <ul>
+                    <li><a href="projeto1.html">Projeto 1</a></li>
+                </ul>
+
+                <article>
+
+                    <p>
+                        faço projetos de sites, aplicativos e sistemas, utilizando as mais recentes tecnologias para
+                        garantir que cada
+                    </p>
+
+                </article>
+
+            </section>
+
+</body>
+
+</html>
